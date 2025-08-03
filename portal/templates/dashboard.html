@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tailwebs - Dashboard</title>
+    <link rel="stylesheet" href="/static/portal/style.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="left">Tailwebs.</div>
+        <div class="right">
+            <button onclick="location.href='/'">Home</button>
+            <button onclick="logout()">Logout</button>
+        </div>
+    </div>
+
+    <table id="student-table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Subject</th>
+                <th>Marks</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <button id="add-btn">Add</button>
+
+    <div id="modal" class="modal hidden">
+        <form id="add-form">
+            <input type="text" id="add-name" placeholder="Name" required />
+            <input type="text" id="add-subject" placeholder="Subject" required />
+            <input type="number" id="add-marks" placeholder="Marks" required />
+            <button type="submit">Submit</button>
+            <button type="button" onclick="closeModal()">Cancel</button>
+        </form>
+    </div>
+
+    <script src="/static/portal/script.js"></script>
+</body>
+</html>
